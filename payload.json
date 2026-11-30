@@ -1,29 +1,37 @@
 {
-  "date": "2026-05-01",
+  "date": "2026-11-30",
   "items": [
     {
-      "title": "TV Republika wzięła 37 mln od firmy z rosyjskim śladem. Sakiewicz: ceny były konkurencyjne",
-      "summary": "Instytut Monitorowania Mediów ujawnił, że TV Republika odebrała blisko 37 mln zł — 70 proc. całego budżetu reklamowego Zondacrypto — za prawie 6000 spotów emitowanych przez dwa lata. Firma jest powiązana z rosyjską mafią i objęta śledztwem ws. oszustwa wobec 30 tys. klientów. Tomasz Sakiewicz twierdzi, że dane są zawyżone siedmiokrotnie, a ceny na jego antenie były po prostu bardziej konkurencyjne. Kaczyński ogłosił, że PiS nie ma nic wspólnego z tą firmą — choć przez dwa lata to Republika reklamowała ją swoim widzom.",
-      "angle": "Stacja budująca markę na walce z rosyjskim wpływem przez dwa lata zarabiała grube miliony na reklamach podmiotu uznanego za powiązany z rosyjską przestępczością zorganizowaną — i tłumaczy się stawkami cenowymi.",
-      "category": "media",
-      "url": "https://www.rp.pl/media/art44230831-tv-republika-zarobila-miliony-na-reklamach-zondacrypto-sakiewicz-zaprzecza",
-      "source": "Rzeczpospolita"
-    },
-    {
-      "title": "Nawrocki w 9 miesięcy zawetował więcej ustaw niż Duda przez 10 lat prezydentury",
-      "summary": "Karol Nawrocki zawetował już ponad 30 ustaw od inauguracji w sierpniu 2025 r. Andrzej Duda przez całe dwie kadencje zdążył zawetować 19 ustaw, Komorowski przez 5 lat — 11. Minister Żurek alarmuje: w zaledwie 4 miesiące Nawrocki zawetował tyle co Lech Kaczyński przez całą kadencję i jeśli utrzyma tempo, do wiosny 2027 pobije łączny dorobek wszystkich poprzedników razem wziętych.",
-      "angle": "Prezydent bije historyczne rekordy blokady legislacyjnej — tyle że każde weto to konkretna ustawa, która nie wchodzi w życie, a wyborcy rzadko słyszą co dokładnie zablokował i dlaczego.",
+      "title": "Minister MSWiA brał ze spółek Skarbu Państwa — tak jak PiS, które sam krytykował",
+      "summary": "TVN24 ujawnił, że 2/3 z 724 tys. zł zebranych przez ministra Marcina Kierwińskiego na kampanię w 2023 r. pochodziło od 113 osób związanych ze spółkami i instytucjami nadzorowanymi przez KO. Tusk zapowiedział dymisję, jeśli zarzuty się potwierdzą, i od razu oświadczył, że 'żaden darczyńca nie zasiada w radach nadzorczych' — po czym dziennikarz znalazł takiego akurat w dniu konferencji. Konfederacja złożyła zawiadomienie do prokuratury.",
+      "angle": "W 2022 r. Kierwiński mówił o wpłatach na kampanie PiS-owców: 'nie ma cech dobrowolności' — teraz jego własna kampania wygląda identycznie, a on milczy.",
       "category": "polityka",
-      "url": "https://konkret24.tvn24.pl/polityka/karol-nawrocki-zawetowal-rekordowa-liczbe-ustaw-policzylismy-st8881758",
-      "source": "TVN24 Konkret24"
+      "url": "https://www.bankier.pl/wiadomosc/Burza-wokol-724-tys-zl-na-kampanie-Kierwinskiego-Premier-zapowiada-dymisje-jesli-zarzuty-sie-potwierdza-9236242.html",
+      "source": "Bankier.pl"
     },
     {
-      "title": "Polscy medaliści bez premii. PKOl: nie stać nas na wypłatę. Neon Zondacrypto zdemontowany",
-      "summary": "Skoczkowie Kacper Tomasiak i Paweł Wąsek oraz panczenista Władimir Semirunnij, medaliści zimowych igrzysk w Mediolanie, wciąż nie dostali 950 tys. zł obiecanych przez sponsora PKOl — Zondacrypto. Termin płatności faktury minął 30 kwietnia, pieniądze nie wpłynęły. Rzeczniczka PKOl przyznała wprost: dziś nie stać nas na wypłatę. Wieczorem z siedziby komitetu zdemontowano neon tej firmy.",
-      "angle": "Sportowcy zdobyli medale dla kraju, a instytucja zarządzająca polskim olimpizmem przez dwa lata czerpała z logo firmy powiązanej z rosyjską przestępczością — i teraz tych samych sportowców zostawia bez obiecanych pieniędzy.",
-      "category": "inne",
-      "url": "https://www.bankier.pl/wiadomosc/Medalisci-zimowych-igrzysk-wciaz-bez-premii-PKOl-zdejmuje-neon-gieldy-Zondacrypto-9126400.html",
-      "source": "Bankier.pl"
+      "title": "Polska płaci miliard złotych za wojskowe AI Palantira. ABW nie zrobiło oceny ryzyka — bo nikt nie poprosił",
+      "summary": "MON podpisało 27 listopada pięcioletni kontrakt z Palantir Technologies na system AI dla wojska (kryptonim Saturn) za ok. 300 mln dolarów, czyli około miliarda złotych. Polska spółka Palantira należy w 100% do centrali w USA, więc wszelkie gwarancje 'suwerenności danych' i tak nie wiążą amerykańskiego sądu. Kontrwywiad wojskowy (SKW) oświadczył, że nie sporządził żadnej oceny ryzyka, bo ani MON, ani Kancelaria Premiera nie złożyły stosownego wniosku.",
+      "angle": "Miliard złotych na system zarządzający tajnymi danymi całej armii, spółka pod jurysdykcją USA — a oceny bezpieczeństwa brak, bo nikt po prostu nie wpadł, żeby zapytać.",
+      "category": "korporacja",
+      "url": "https://www.money.pl/polityka/mon-podpisalo-z-palantirem-umowe-na-system-ai-dla-wojska-7355622002747488a.html",
+      "source": "Money.pl"
+    },
+    {
+      "title": "Prezes Trybunału Konstytucyjnego pisze pisma do policji, żeby wpuścili go do biura",
+      "summary": "Bogdan Święczkowski, prezes Trybunału Konstytucyjnego, od kilku tygodni nie może wejść do siedziby TK — straż obiektu i postanowienie sądu blokują mu wstęp. 28 listopada jego pełnomocnik wysłał oficjalne pismo do komendanta stołecznego policji, żądając eskorty i 'zaprzestania utrudniania dostępu do miejsca pracy'. Policja w odpowiedzi odesłała do sądów.",
+      "angle": "Głowa organu, który ma stać na straży Konstytucji, od tygodni koresponduje z dzielnicowym, żeby wejść do własnego gabinetu — to nie kafka, to polska praworządność w listopadzie 2026.",
+      "category": "polityka",
+      "url": "https://goniec.pl/spor-o-tk-swieczkowski-skierowal-pismo-do-policji-jest-oficjalny-komentarz-js-wmp-281126",
+      "source": "Goniec.pl"
+    },
+    {
+      "title": "Korupcja w Dolnośląskim Urzędzie Wojewódzkim: NIK ostrzegał od 2018 r., CBA robiło rewizję — zero reakcji",
+      "summary": "Policja zatrzymała 12 osób, w tym trzech kierowniczych urzędników Dolnośląskiego Urzędu Wojewódzkiego, podejrzanych o przyjmowanie łapówek przy legalizacji pobytu cudzoziemców. Zabezpieczono ok. 200 tys. zł gotówki, waluty obcej i złote monety. Najwyższa Izba Kontroli sygnalizowała nieprawidłowości w tym samym urzędzie już w 2018 r., a CBA przeprowadziło przeszukanie dwa lata temu.",
+      "angle": "Osiem lat ostrzeżeń, jeden raport NIK, jedna rewizja CBA — i przez cały ten czas nikt w urzędzie nie wpadł, że może warto coś zmienić.",
+      "category": "urzędy",
+      "url": "https://tysol.pl/wiadomosci/afera-korupcyjna-w-urzedzie-wojewodzkim-na-dolnym-slasku-zatrzymano-12-osob,227423",
+      "source": "Tysol.pl"
     }
   ]
 }
