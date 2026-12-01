@@ -1,29 +1,37 @@
 {
-  "date": "2026-05-01",
+  "date": "2026-12-01",
   "items": [
     {
-      "title": "TV Republika wzięła 37 mln od firmy z rosyjskim śladem. Sakiewicz: ceny były konkurencyjne",
-      "summary": "Instytut Monitorowania Mediów ujawnił, że TV Republika odebrała blisko 37 mln zł — 70 proc. całego budżetu reklamowego Zondacrypto — za prawie 6000 spotów emitowanych przez dwa lata. Firma jest powiązana z rosyjską mafią i objęta śledztwem ws. oszustwa wobec 30 tys. klientów. Tomasz Sakiewicz twierdzi, że dane są zawyżone siedmiokrotnie, a ceny na jego antenie były po prostu bardziej konkurencyjne. Kaczyński ogłosił, że PiS nie ma nic wspólnego z tą firmą — choć przez dwa lata to Republika reklamowała ją swoim widzom.",
-      "angle": "Stacja budująca markę na walce z rosyjskim wpływem przez dwa lata zarabiała grube miliony na reklamach podmiotu uznanego za powiązany z rosyjską przestępczością zorganizowaną — i tłumaczy się stawkami cenowymi.",
-      "category": "media",
-      "url": "https://www.rp.pl/media/art44230831-tv-republika-zarobila-miliony-na-reklamach-zondacrypto-sakiewicz-zaprzecza",
-      "source": "Rzeczpospolita"
-    },
-    {
-      "title": "Nawrocki w 9 miesięcy zawetował więcej ustaw niż Duda przez 10 lat prezydentury",
-      "summary": "Karol Nawrocki zawetował już ponad 30 ustaw od inauguracji w sierpniu 2025 r. Andrzej Duda przez całe dwie kadencje zdążył zawetować 19 ustaw, Komorowski przez 5 lat — 11. Minister Żurek alarmuje: w zaledwie 4 miesiące Nawrocki zawetował tyle co Lech Kaczyński przez całą kadencję i jeśli utrzyma tempo, do wiosny 2027 pobije łączny dorobek wszystkich poprzedników razem wziętych.",
-      "angle": "Prezydent bije historyczne rekordy blokady legislacyjnej — tyle że każde weto to konkretna ustawa, która nie wchodzi w życie, a wyborcy rzadko słyszą co dokładnie zablokował i dlaczego.",
+      "title": "Nawrocki wetuje aborcję, Czarzasty idzie do pseudo-TK — 3 lata i wciąż kółko",
+      "summary": "30 listopada prezydent Nawrocki zawetował dwie ustawy liberalizujące prawo aborcyjne — przywracającą aborcję przy wadach płodu i dekryminalizującą pomoc przy aborcji, uchwalone przez Sejm w październiku 2026. Marszałek Czarzasty zapowiedział złożenie wniosków do Trybunału Konstytucyjnego.",
+      "angle": "Koalicja trzy lata rządziła i przez trzy lata 'próbowała' z aborcją. Ale ten sam Czarzasty, który przez lata nazywał TK 'pseudo-trybunałem Kaczyńskiego', teraz jako narzędzie odwetu wyciąga właśnie TK. Zasady dla was, trybunały dla nas.",
       "category": "polityka",
-      "url": "https://konkret24.tvn24.pl/polityka/karol-nawrocki-zawetowal-rekordowa-liczbe-ustaw-policzylismy-st8881758",
-      "source": "TVN24 Konkret24"
+      "url": "https://tvn24.pl/polska/prezydent-karol-nawrocki-zdecydowal-w-sprawie-ustaw-aborcyjnych-st9364035",
+      "source": "TVN24"
     },
     {
-      "title": "Polscy medaliści bez premii. PKOl: nie stać nas na wypłatę. Neon Zondacrypto zdemontowany",
-      "summary": "Skoczkowie Kacper Tomasiak i Paweł Wąsek oraz panczenista Władimir Semirunnij, medaliści zimowych igrzysk w Mediolanie, wciąż nie dostali 950 tys. zł obiecanych przez sponsora PKOl — Zondacrypto. Termin płatności faktury minął 30 kwietnia, pieniądze nie wpłynęły. Rzeczniczka PKOl przyznała wprost: dziś nie stać nas na wypłatę. Wieczorem z siedziby komitetu zdemontowano neon tej firmy.",
-      "angle": "Sportowcy zdobyli medale dla kraju, a instytucja zarządzająca polskim olimpizmem przez dwa lata czerpała z logo firmy powiązanej z rosyjską przestępczością — i teraz tych samych sportowców zostawia bez obiecanych pieniędzy.",
-      "category": "inne",
-      "url": "https://www.bankier.pl/wiadomosc/Medalisci-zimowych-igrzysk-wciaz-bez-premii-PKOl-zdejmuje-neon-gieldy-Zondacrypto-9126400.html",
-      "source": "Bankier.pl"
+      "title": "Koalicja obiecała odpolitycznienie spółek — i obsadziła je 219 znajomymi",
+      "summary": "'Rzeczpospolita' zidentyfikowała co najmniej 219 osób powiązanych z koalicją rządzącą, które trafiły do zarządów i rad nadzorczych spółek Skarbu Państwa po zmianie władzy w 2023 r. Ponad połowę listy, 117 osób, stanowią działacze PSL i Polski 2050. Ministerstwo Aktywów Państwowych wysłało projekt ustawy o odpolitycznieniu do konsultacji w październiku 2026.",
+      "angle": "W 2023 roku '68. konkret' koalicji brzmiał: odpolitycznimy spółki państwowe. Dwa lata i 219 nominacji partyjnych później projekt ustawy wylądował w koszu. Nowa władza, stare zwyczaje — tylko twarze się zmieniły.",
+      "category": "polityka",
+      "url": "https://www.money.pl/polityka/sami-swoi-w-spolkach-byla-minister-to-polowanie-na-czarownice-7356908279105632v.html",
+      "source": "money.pl"
+    },
+    {
+      "title": "Prokuratura: Sienkiewicz nie przekroczył uprawnień przy przejęciu TVP — PiS latami krzyczało 'zamach'",
+      "summary": "Prokuratura Okręgowa w Warszawie częściowo umorzyła śledztwo ws. zmiany władz TVP, Polskiego Radia i PAP w grudniu 2023 r., uznając że minister Bartłomiej Sienkiewicz działał w granicach prawa. Jedno śledztwo — dotyczące zagłuszenia sygnału TVP Info — nadal trwa.",
+      "angle": "Przez trzy lata opozycja nazywała przejęcie mediów publicznych 'zamachem stanu'. Teraz prokuratura — podległa temu samemu rządowi — mówi, że wszystko było legalne. Ktoś tu kłamał przez lata. Pytanie: kto i dlaczego.",
+      "category": "media",
+      "url": "https://www.rmf24.pl/fakty/polska/news-czesciowe-umorzenie-sledztwa-ws-zmian-w-mediach-sienkiewicz-,nIdn,1028480",
+      "source": "RMF24"
+    },
+    {
+      "title": "Złoto i 200 tys. zł gotówki za szybszy stempel w urzędzie — 12 zatrzymanych we Wrocławiu",
+      "summary": "Dolnośląska policja zatrzymała 12 osób, w tym trzech urzędników Dolnośląskiego Urzędu Wojewódzkiego, podejrzanych o przyjmowanie łapówek — gotówki i złotych monet — za przyspieszanie procedur legalizacji pobytu cudzoziemców. Proceder miał trwać od 2023 do 2025 r.",
+      "angle": "System legalizacji pobytu był tak powolny i nieprzejrzysty, że samorzutnie wyhodował rynek korupcyjny — urzędnicy zarabiali na wstawaniu wcześniej z krzesła. To nie jest przypadkowy urzędnik: to system, który korupcję produkuje strukturalnie.",
+      "category": "urzędy",
+      "url": "https://wroclaw.naszemiasto.pl/12-osob-zatrzymanych-w-sprawie-korupcji-w-dolnoslaskim-urzedzie-wojewodzkim-chodzi-o-legalizacje-pobytu-cudzoziemcow/ar/c1p2-29564749",
+      "source": "Nasze Miasto Wrocław"
     }
   ]
 }
