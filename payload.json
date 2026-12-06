@@ -1,28 +1,44 @@
 {
-  "date": "2026-05-01",
+  "date": "2026-12-06",
   "items": [
     {
-      "title": "TV Republika wzięła 37 mln od firmy z rosyjskim śladem. Sakiewicz: ceny były konkurencyjne",
-      "summary": "Instytut Monitorowania Mediów ujawnił, że TV Republika odebrała blisko 37 mln zł — 70 proc. całego budżetu reklamowego Zondacrypto — za prawie 6000 spotów emitowanych przez dwa lata. Firma jest powiązana z rosyjską mafią i objęta śledztwem ws. oszustwa wobec 30 tys. klientów. Tomasz Sakiewicz twierdzi, że dane są zawyżone siedmiokrotnie, a ceny na jego antenie były po prostu bardziej konkurencyjne. Kaczyński ogłosił, że PiS nie ma nic wspólnego z tą firmą — choć przez dwa lata to Republika reklamowała ją swoim widzom.",
-      "angle": "Stacja budująca markę na walce z rosyjskim wpływem przez dwa lata zarabiała grube miliony na reklamach podmiotu uznanego za powiązany z rosyjską przestępczością zorganizowaną — i tłumaczy się stawkami cenowymi.",
-      "category": "media",
-      "url": "https://www.rp.pl/media/art44230831-tv-republika-zarobila-miliony-na-reklamach-zondacrypto-sakiewicz-zaprzecza",
+      "title": "Była minister ujawnia: Tusk groził jej utratą stanowiska za sprzeciw wobec kredytu 0%",
+      "summary": "Katarzyna Pełczyńska-Nałęcz (Polska 2050), która opuściła rząd w październiku 2026 r., ujawniła w wywiadzie dla Polsat News, że premier Donald Tusk wielokrotnie groził jej dymisją podczas nieformalnych posiedzeń rządu. Spór dotyczył kredytu 0%, który ministra krytykowała jako narzędzie wzbogacenia deweloperów i banków. Tusk miał też celowo blokować mianowania jej wiceministrów, co opisała jako polityczne duszenie.",
+      "angle": "Rząd 'demokratycznej opozycji', który przez lata oskarżał PiS o autorytaryzm, zamykał usta własnym ministrom groźbami dymisji.",
+      "category": "polityka",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/pelczynska-nalecz-ujawnia-kulisy-pracy-w-rzadzie-premier-zagrozil-mi-utrata-stolka/",
+      "source": "Polsat News"
+    },
+    {
+      "title": "Kaczyński chce likwidować rady nadzorcze – te same, które przez 8 lat pakował swoimi ludźmi",
+      "summary": "PiS zapowiedział projekt ustawy o likwidacji rad nadzorczych w spółkach Skarbu Państwa i samorządowych. Jarosław Kaczyński ogłosił to, jednocześnie atakując obecną koalicję za obsadzanie spółek partyjnymi nominatami. Przez 8 lat rządów PiS (2015–2023) rady nadzorcze Orlenu, PKP, LOT i innych spółek były obsadzane lojalistami partii.",
+      "angle": "Człowiek, który uczynił rady nadzorcze polską formą partyjnej łupy, zapowiada teraz ustawę o ich likwidacji. Hipokryzja osiąga poziom olimpijski.",
+      "category": "polityka",
+      "url": "https://www.rp.pl/polityka/art45593181-kaczynski-zapowiada-likwidacje-rad-nadzorczych-w-tle-ustalenia-rz-o-spolkach-skarbu-panstwa",
       "source": "Rzeczpospolita"
     },
     {
-      "title": "Nawrocki w 9 miesięcy zawetował więcej ustaw niż Duda przez 10 lat prezydentury",
-      "summary": "Karol Nawrocki zawetował już ponad 30 ustaw od inauguracji w sierpniu 2025 r. Andrzej Duda przez całe dwie kadencje zdążył zawetować 19 ustaw, Komorowski przez 5 lat — 11. Minister Żurek alarmuje: w zaledwie 4 miesiące Nawrocki zawetował tyle co Lech Kaczyński przez całą kadencję i jeśli utrzyma tempo, do wiosny 2027 pobije łączny dorobek wszystkich poprzedników razem wziętych.",
-      "angle": "Prezydent bije historyczne rekordy blokady legislacyjnej — tyle że każde weto to konkretna ustawa, która nie wchodzi w życie, a wyborcy rzadko słyszą co dokładnie zablokował i dlaczego.",
-      "category": "polityka",
-      "url": "https://konkret24.tvn24.pl/polityka/karol-nawrocki-zawetowal-rekordowa-liczbe-ustaw-policzylismy-st8881758",
-      "source": "TVN24 Konkret24"
+      "title": "Sejm uchwalił budżet 2027 z deficytem 281 mld zł i odrzucił symboliczne cięcie kancelarii Nawrockiego",
+      "summary": "Sejm uchwalił 4 grudnia budżet na 2027 rok z deficytem 281,2 mld zł – to trzeci rok z rzędu, gdy deficyt przekracza 270 mld zł. Upadła poprawka Lewicy zmniejszająca budżet Kancelarii Prezydenta o 100 mln zł, którą zablokowali posłowie PSL i Polska 2050. Budżet trafi teraz do Senatu.",
+      "angle": "Koalicja bije się w pierś w sprawie Nawrockiego, ale gdy przyszło do głosowania, zablokowała symboliczne cięcie jego kancelarii. Zjednoczona retoryka, podzielone interesy.",
+      "category": "urzędy",
+      "url": "https://www.money.pl/gospodarka/budzet-na-2027-r-sejm-zdecydowal-7357939753400576a.html",
+      "source": "Money.pl"
     },
     {
-      "title": "Polscy medaliści bez premii. PKOl: nie stać nas na wypłatę. Neon Zondacrypto zdemontowany",
-      "summary": "Skoczkowie Kacper Tomasiak i Paweł Wąsek oraz panczenista Władimir Semirunnij, medaliści zimowych igrzysk w Mediolanie, wciąż nie dostali 950 tys. zł obiecanych przez sponsora PKOl — Zondacrypto. Termin płatności faktury minął 30 kwietnia, pieniądze nie wpłynęły. Rzeczniczka PKOl przyznała wprost: dziś nie stać nas na wypłatę. Wieczorem z siedziby komitetu zdemontowano neon tej firmy.",
-      "angle": "Sportowcy zdobyli medale dla kraju, a instytucja zarządzająca polskim olimpizmem przez dwa lata czerpała z logo firmy powiązanej z rosyjską przestępczością — i teraz tych samych sportowców zostawia bez obiecanych pieniędzy.",
-      "category": "inne",
-      "url": "https://www.bankier.pl/wiadomosc/Medalisci-zimowych-igrzysk-wciaz-bez-premii-PKOl-zdejmuje-neon-gieldy-Zondacrypto-9126400.html",
+      "title": "Ruszył wielki proces Collegium Humanum. Prezydent Wrocławia: oskarżony, lecz nieobecny",
+      "summary": "3 grudnia 2026 r. w Sądzie Okręgowym w Warszawie ruszył proces 29 oskarżonych ws. Collegium Humanum, nazwanej przez prokuratorów 'fabryką dyplomów'. Wśród oskarżonych jest prezydent Wrocławia Jacek Sutryk, któremu zarzucono przyjmowanie korzyści majątkowych za stanowiska w spółkach samorządowych. Na pierwsze posiedzenie Sutryk się nie stawił – reprezentował go pełnomocnik.",
+      "angle": "Prezydent dużego polskiego miasta, oskarżony o handlowanie dyplomami i stanowiskami, uznał, że ma ważniejsze zajęcia niż własna rozprawa sądowa.",
+      "category": "polityka",
+      "url": "https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11411777,rozpoczal-sie-proces-ws-collegium-humanum-wsrod-oskarzonych-prezydent-wroclawia-jacek-sutryk.html",
+      "source": "Gazeta Prawna"
+    },
+    {
+      "title": "Raport Pegasus: NSO miało pełny dostęp do danych, Tusk – 'zorganizowana grupa przestępcza rządziła Polską'",
+      "summary": "Komisja śledcza ds. Pegasusa przedstawiła 1 grudnia raport końcowy. Wynika z niego m.in., że system działał bez wymaganej akredytacji bezpieczeństwa, dane trafiały za granicę, a izraelski producent miał pełny dostęp do zebranych informacji. Prokuratura prowadzi śledztwo: 44 pokrzywdzonych, 9 podejrzanych, w tym byli szefowie ABW i CBA.",
+      "angle": "PiS latami twierdziło, że Pegasus służy tylko do walki z przestępczością. Komisja ustaliła, że szpiegowano opozycję, rodziny polityków i prawników – a PiS nadal mówi, że wszystko było zgodne z prawem.",
+      "category": "polityka",
+      "url": "https://www.bankier.pl/wiadomosc/Tusk-o-Pegasusie-Polska-przez-lata-rzadzila-zorganizowana-grupa-przestepcza-9238555.html",
       "source": "Bankier.pl"
     }
   ]
