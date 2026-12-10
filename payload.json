@@ -1,29 +1,37 @@
 {
-  "date": "2026-05-01",
+  "date": "2026-12-10",
   "items": [
     {
-      "title": "TV Republika wzięła 37 mln od firmy z rosyjskim śladem. Sakiewicz: ceny były konkurencyjne",
-      "summary": "Instytut Monitorowania Mediów ujawnił, że TV Republika odebrała blisko 37 mln zł — 70 proc. całego budżetu reklamowego Zondacrypto — za prawie 6000 spotów emitowanych przez dwa lata. Firma jest powiązana z rosyjską mafią i objęta śledztwem ws. oszustwa wobec 30 tys. klientów. Tomasz Sakiewicz twierdzi, że dane są zawyżone siedmiokrotnie, a ceny na jego antenie były po prostu bardziej konkurencyjne. Kaczyński ogłosił, że PiS nie ma nic wspólnego z tą firmą — choć przez dwa lata to Republika reklamowała ją swoim widzom.",
-      "angle": "Stacja budująca markę na walce z rosyjskim wpływem przez dwa lata zarabiała grube miliony na reklamach podmiotu uznanego za powiązany z rosyjską przestępczością zorganizowaną — i tłumaczy się stawkami cenowymi.",
-      "category": "media",
-      "url": "https://www.rp.pl/media/art44230831-tv-republika-zarobila-miliony-na-reklamach-zondacrypto-sakiewicz-zaprzecza",
-      "source": "Rzeczpospolita"
-    },
-    {
-      "title": "Nawrocki w 9 miesięcy zawetował więcej ustaw niż Duda przez 10 lat prezydentury",
-      "summary": "Karol Nawrocki zawetował już ponad 30 ustaw od inauguracji w sierpniu 2025 r. Andrzej Duda przez całe dwie kadencje zdążył zawetować 19 ustaw, Komorowski przez 5 lat — 11. Minister Żurek alarmuje: w zaledwie 4 miesiące Nawrocki zawetował tyle co Lech Kaczyński przez całą kadencję i jeśli utrzyma tempo, do wiosny 2027 pobije łączny dorobek wszystkich poprzedników razem wziętych.",
-      "angle": "Prezydent bije historyczne rekordy blokady legislacyjnej — tyle że każde weto to konkretna ustawa, która nie wchodzi w życie, a wyborcy rzadko słyszą co dokładnie zablokował i dlaczego.",
+      "title": "Kaczyński: Braun prorosyjski antysemita — ale koalicja? Nie wykluczam",
+      "summary": "Jarosław Kaczyński przez cały rok 2026 kategorycznie odrzucał koalicję z Grzegorzem Braunem. W wywiadzie dla Rzeczpospolitej z 7 grudnia zmienił zdanie: priorytetem jest odsunięcie rządu Tuska, koalicja z nikim nie jest wykluczona. Konkret24 udokumentował całą historię wcześniejszych twardych deklaracji Kaczyńskiego.",
+      "angle": "Zasady istnieją do momentu, kiedy stoją na drodze do władzy — Kaczyński sam wcześniej nazywał Brauna zagrożeniem dla Polski, teraz mówi że nie zna jego prywatnych poglądów.",
       "category": "polityka",
-      "url": "https://konkret24.tvn24.pl/polityka/karol-nawrocki-zawetowal-rekordowa-liczbe-ustaw-policzylismy-st8881758",
-      "source": "TVN24 Konkret24"
+      "url": "https://tvn24.pl/polska/jaroslaw-kaczynski-o-mozliwej-koalicji-z-grzegorzem-braunem-nie-wykluczam-odsuniecie-aktualnego-rzadu-to-priorytet-st9375297",
+      "source": "TVN24"
     },
     {
-      "title": "Polscy medaliści bez premii. PKOl: nie stać nas na wypłatę. Neon Zondacrypto zdemontowany",
-      "summary": "Skoczkowie Kacper Tomasiak i Paweł Wąsek oraz panczenista Władimir Semirunnij, medaliści zimowych igrzysk w Mediolanie, wciąż nie dostali 950 tys. zł obiecanych przez sponsora PKOl — Zondacrypto. Termin płatności faktury minął 30 kwietnia, pieniądze nie wpłynęły. Rzeczniczka PKOl przyznała wprost: dziś nie stać nas na wypłatę. Wieczorem z siedziby komitetu zdemontowano neon tej firmy.",
-      "angle": "Sportowcy zdobyli medale dla kraju, a instytucja zarządzająca polskim olimpizmem przez dwa lata czerpała z logo firmy powiązanej z rosyjską przestępczością — i teraz tych samych sportowców zostawia bez obiecanych pieniędzy.",
+      "title": "Czarzasty na Chanukę: 'była, jest i będzie'. Na Boże Narodzenie? 'Grudniowe święta'",
+      "summary": "Marszałek Sejmu zaprosił wszystkich posłów i senatorów na spotkanie opłatkowe — ale w zaproszeniu ani razu nie padło słowo 'Boże Narodzenie'. Kilka dni wcześniej na uroczystości chanukowej mówił, że Chanuka 'była, jest i będzie' organizowana w Sejmie. Leszek Miller zakpił: 'mógł zostać grudniowym waflem'.",
+      "angle": "Kiedy polityczna poprawność zaczyna zjadać własny ogon: marszałek Sejmu boi się napisać 'Boże Narodzenie' do 460 posłów w kraju, gdzie 90% identyfikuje się jako katolicy.",
+      "category": "polityka",
+      "url": "https://www.wprost.pl/kraj/12527434/wlodzimierz-czarzasty-zaprosil-na-spotkanie-w-sejmie-dwa-slowa-wywolaly-burze.html",
+      "source": "Wprost"
+    },
+    {
+      "title": "Ustawa 3003: rząd zamraża majątek bez wyroku sądu za 'manipulację informacyjną'",
+      "summary": "Ustawa o środkach ograniczających, uchwalona 6 listopada przez koalicję (240 do 202 głosów), daje ministrowi spraw wewnętrznych prawo zamrożenia kont i kryptoaktywów bez wyroku sądowego. Kary do 20 mln zł i do 12 lat więzienia. Sejm odrzucił poprawki Senatu łagodzące przepisy, teraz czeka na decyzję prezydenta Nawrockiego.",
+      "angle": "Rząd, który przejął władzę pod hasłem 'przywracania praworządności', tworzy narzędzie do zamrażania majątku obywateli bez sądowej kontroli — a przepis o 'manipulacji informacyjnej' jest zbyt szeroki, żeby nie martwić.",
+      "category": "urzędy",
+      "url": "https://ksiegowosc.infor.pl/7721931,kary-do-20-mln-zl-i-zamrazanie-majatku-bez-sadu-kontrowersyjny-druk-3003-wraca-do-sejmu.html",
+      "source": "Infor.pl"
+    },
+    {
+      "title": "27 meczów, 20 osób z zarzutami, 600 tys. zł zysku — rozbito siatkę ustawiania meczów",
+      "summary": "Śląska policja ogłosiła 9 grudnia postawienie zarzutów 20 osobom, w tym czynnym piłkarzom z Ekstraklasy i reprezentantowi Polski w futsalu. Proceder objął 15 meczów w Polsce i 12 w Finlandii z udziałem polskich graczy. Sprawa zaczęła się od meczu II-ligowego we wrześniu 2025, łącznie ponad 235 zarzutów.",
+      "angle": "Polskiej piłce nie grozi tylko słaba jakość — grozi jej systemowa korupcja, która co kilka lat wybucha przy okazji śledztw, a PZPN za każdym razem mówi, że to margines.",
       "category": "inne",
-      "url": "https://www.bankier.pl/wiadomosc/Medalisci-zimowych-igrzysk-wciaz-bez-premii-PKOl-zdejmuje-neon-gieldy-Zondacrypto-9126400.html",
-      "source": "Bankier.pl"
+      "url": "https://tvn24.pl/katowice/slask-mieli-ustawiac-mecze-pilkarskie-20-osob-z-zarzutami-st9379020",
+      "source": "TVN24"
     }
   ]
 }
