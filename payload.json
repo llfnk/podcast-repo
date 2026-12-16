@@ -1,29 +1,37 @@
 {
-  "date": "2026-05-01",
+  "date": "2026-12-16",
   "items": [
     {
-      "title": "TV Republika wzięła 37 mln od firmy z rosyjskim śladem. Sakiewicz: ceny były konkurencyjne",
-      "summary": "Instytut Monitorowania Mediów ujawnił, że TV Republika odebrała blisko 37 mln zł — 70 proc. całego budżetu reklamowego Zondacrypto — za prawie 6000 spotów emitowanych przez dwa lata. Firma jest powiązana z rosyjską mafią i objęta śledztwem ws. oszustwa wobec 30 tys. klientów. Tomasz Sakiewicz twierdzi, że dane są zawyżone siedmiokrotnie, a ceny na jego antenie były po prostu bardziej konkurencyjne. Kaczyński ogłosił, że PiS nie ma nic wspólnego z tą firmą — choć przez dwa lata to Republika reklamowała ją swoim widzom.",
-      "angle": "Stacja budująca markę na walce z rosyjskim wpływem przez dwa lata zarabiała grube miliony na reklamach podmiotu uznanego za powiązany z rosyjską przestępczością zorganizowaną — i tłumaczy się stawkami cenowymi.",
-      "category": "media",
-      "url": "https://www.rp.pl/media/art44230831-tv-republika-zarobila-miliony-na-reklamach-zondacrypto-sakiewicz-zaprzecza",
-      "source": "Rzeczpospolita"
-    },
-    {
-      "title": "Nawrocki w 9 miesięcy zawetował więcej ustaw niż Duda przez 10 lat prezydentury",
-      "summary": "Karol Nawrocki zawetował już ponad 30 ustaw od inauguracji w sierpniu 2025 r. Andrzej Duda przez całe dwie kadencje zdążył zawetować 19 ustaw, Komorowski przez 5 lat — 11. Minister Żurek alarmuje: w zaledwie 4 miesiące Nawrocki zawetował tyle co Lech Kaczyński przez całą kadencję i jeśli utrzyma tempo, do wiosny 2027 pobije łączny dorobek wszystkich poprzedników razem wziętych.",
-      "angle": "Prezydent bije historyczne rekordy blokady legislacyjnej — tyle że każde weto to konkretna ustawa, która nie wchodzi w życie, a wyborcy rzadko słyszą co dokładnie zablokował i dlaczego.",
+      "title": "Nawrocki obiecał artystom wsparcie, zawetował — szef NCK opuszcza jego radę",
+      "summary": "Prezydent Karol Nawrocki 11 grudnia zawetował ustawę o zabezpieczeniu społecznym artystów. Jeszcze w kampanii minister kultury zapewniała, że kandydat 'absolutnie nie zawetuje', bo sam obiecywał wsparcie dla twórców. W proteście z prezydenckiej rady odeszli szef Narodowego Centrum Kultury i dyrektor Festiwalu Beethovena.",
+      "angle": "Podręcznikowy przykład obietnicy wyborczej, która znika po wyborach — odejścia z prezydenckiej rady to publiczny wyrok środowiska, któremu obiecał pomoc.",
       "category": "polityka",
-      "url": "https://konkret24.tvn24.pl/polityka/karol-nawrocki-zawetowal-rekordowa-liczbe-ustaw-policzylismy-st8881758",
-      "source": "TVN24 Konkret24"
+      "url": "https://www.money.pl/finanse/bylo-weto-odchodzi-szef-nck-rezygnuje-z-prezydenckiej-rady-7361552796248096a.html",
+      "source": "Money.pl"
     },
     {
-      "title": "Polscy medaliści bez premii. PKOl: nie stać nas na wypłatę. Neon Zondacrypto zdemontowany",
-      "summary": "Skoczkowie Kacper Tomasiak i Paweł Wąsek oraz panczenista Władimir Semirunnij, medaliści zimowych igrzysk w Mediolanie, wciąż nie dostali 950 tys. zł obiecanych przez sponsora PKOl — Zondacrypto. Termin płatności faktury minął 30 kwietnia, pieniądze nie wpłynęły. Rzeczniczka PKOl przyznała wprost: dziś nie stać nas na wypłatę. Wieczorem z siedziby komitetu zdemontowano neon tej firmy.",
-      "angle": "Sportowcy zdobyli medale dla kraju, a instytucja zarządzająca polskim olimpizmem przez dwa lata czerpała z logo firmy powiązanej z rosyjską przestępczością — i teraz tych samych sportowców zostawia bez obiecanych pieniędzy.",
+      "title": "PE uchylił Kamińskiemu immunitet po raz drugi — za to, co robił jako szef CBA",
+      "summary": "15 grudnia Parlament Europejski zagłosował za uchyleniem immunitetu europosłowi PiS Mariuszowi Kamińskiemu. To już drugi raz w tej kadencji. Sprawa dotyczy operacji CBA z lat 2007-2009 — prokuratura zarzuca mu prowadzenie tajnych działań wywiadowczych bez podstaw prawnych, w tym akcję o kryptonimie 'Krystyna' wymierzoną w rodzinę Kwaśniewskich.",
+      "angle": "Człowiek, który uczynił z walki z korupcją swój znak firmowy, teraz odpowie za nielegalne działania podległych mu służb — klasyczna ironia historii.",
+      "category": "polityka",
+      "url": "https://tvn24.pl/polska/parlament-europejski-zdecydowal-o-uchyleniu-immunitetu-europosla-pis-mariusza-kaminskiego-st9389092",
+      "source": "TVN24"
+    },
+    {
+      "title": "Morawiecki proponuje odwołanie Czarzastego, bo napisał 'grudniowe święta' zamiast 'Boże Narodzenie'",
+      "summary": "12 grudnia były premier Mateusz Morawiecki zapowiedział popieranie wniosku o odwołanie Marszałka Sejmu Włodzimierza Czarzastego, bo ten wysłał zaproszenia z frazą 'grudniowe święta'. Czarzasty kilka dni wcześniej zapalił chanukowe świece w sejmowej Sali Kolumnowej. Na antenie Polsatu odpowiedział: niech pan złoży sam.",
+      "angle": "Morawiecki robi z terminologii świątecznej instrument walki politycznej — taktyka dobra na social media, zupełnie bez związku z problemami kraju.",
+      "category": "polityka",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-12/bedzie-wniosek-o-odwolanie-czarzastego-morawiecki-o-swietach-bez-komucha/",
+      "source": "Polsat News"
+    },
+    {
+      "title": "CBA przeszukało dom prezesa PZPN Kuleszy — w tle faktury na 40 mln zł",
+      "summary": "15 grudnia agenci CBA weszli do domu prezesa Polskiego Związku Piłki Nożnej Cezarego Kuleszy i kilku innych lokalizacji w trzech województwach. Śledztwo dotyczy umowy PZPN ze spółką Publicon Sport i związku z podejrzeniami o nieprawidłowości przy prowizjach sięgających ponad 2,5 mln zł, a skarbówka zakwestionowała faktury na ponad 40 mln zł. Kulesza broni umowy, twierdząc, że warunki były korzystniejsze niż poprzednia.",
+      "angle": "W grudniu polska piłka nożna bije rekordy: tydzień po zarzutach za ustawianie meczów dla 20 osób, śledczy dobijają do drzwi szefa PZPN — dwa różne skandale, jeden miesiąc.",
       "category": "inne",
-      "url": "https://www.bankier.pl/wiadomosc/Medalisci-zimowych-igrzysk-wciaz-bez-premii-PKOl-zdejmuje-neon-gieldy-Zondacrypto-9126400.html",
-      "source": "Bankier.pl"
+      "url": "https://www.rmf24.pl/fakty/polska/news-przeszukania-cba-u-osob-powiazanych-z-pzpn-min-u-cezarego-ku,nIdn,1030433",
+      "source": "RMF24"
     }
   ]
 }
