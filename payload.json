@@ -1,29 +1,37 @@
 {
-  "date": "2026-05-01",
+  "date": "2026-12-17",
   "items": [
     {
-      "title": "TV Republika wzięła 37 mln od firmy z rosyjskim śladem. Sakiewicz: ceny były konkurencyjne",
-      "summary": "Instytut Monitorowania Mediów ujawnił, że TV Republika odebrała blisko 37 mln zł — 70 proc. całego budżetu reklamowego Zondacrypto — za prawie 6000 spotów emitowanych przez dwa lata. Firma jest powiązana z rosyjską mafią i objęta śledztwem ws. oszustwa wobec 30 tys. klientów. Tomasz Sakiewicz twierdzi, że dane są zawyżone siedmiokrotnie, a ceny na jego antenie były po prostu bardziej konkurencyjne. Kaczyński ogłosił, że PiS nie ma nic wspólnego z tą firmą — choć przez dwa lata to Republika reklamowała ją swoim widzom.",
-      "angle": "Stacja budująca markę na walce z rosyjskim wpływem przez dwa lata zarabiała grube miliony na reklamach podmiotu uznanego za powiązany z rosyjską przestępczością zorganizowaną — i tłumaczy się stawkami cenowymi.",
-      "category": "media",
-      "url": "https://www.rp.pl/media/art44230831-tv-republika-zarobila-miliony-na-reklamach-zondacrypto-sakiewicz-zaprzecza",
-      "source": "Rzeczpospolita"
-    },
-    {
-      "title": "Nawrocki w 9 miesięcy zawetował więcej ustaw niż Duda przez 10 lat prezydentury",
-      "summary": "Karol Nawrocki zawetował już ponad 30 ustaw od inauguracji w sierpniu 2025 r. Andrzej Duda przez całe dwie kadencje zdążył zawetować 19 ustaw, Komorowski przez 5 lat — 11. Minister Żurek alarmuje: w zaledwie 4 miesiące Nawrocki zawetował tyle co Lech Kaczyński przez całą kadencję i jeśli utrzyma tempo, do wiosny 2027 pobije łączny dorobek wszystkich poprzedników razem wziętych.",
-      "angle": "Prezydent bije historyczne rekordy blokady legislacyjnej — tyle że każde weto to konkretna ustawa, która nie wchodzi w życie, a wyborcy rzadko słyszą co dokładnie zablokował i dlaczego.",
+      "title": "Syn znajomego prezydenta oferował ulaskawienie za 30 tys. zl na fundacje Nawrockiej",
+      "summary": "Prokuratura ma nowego swiadka - taksowkarza z Trojmiasta, ktory zeznał, ze Mateusz P., syn znajomego pary prezydenckiej, oferowal mu pomoc w uzyskaniu ulaskawienia od prezydenta Nawrockiego za 30-40 tys. zl wplacanych na fundacje zony prezydenta 'Blisko ludzkich spraw'. NBP odmowil prokuraturze dokumentow, Kancelaria Prezydenta zaprzecza.",
+      "angle": "Prezydent, ktory mial byc straznikiem prawa, otoczony jest afera handlu laska prezydencka - klasyczne 'zasady dla nas, nie dla was' w najczystszej postaci.",
       "category": "polityka",
-      "url": "https://konkret24.tvn24.pl/polityka/karol-nawrocki-zawetowal-rekordowa-liczbe-ustaw-policzylismy-st8881758",
-      "source": "TVN24 Konkret24"
+      "url": "https://wiadomosci.onet.pl/tylko-w-onecie/ulaskawienie-za-wplate-na-fundacje-marty-nawrockiej-prokuratura-ma-nowego-swiadka/s6bfe35",
+      "source": "Onet.pl"
     },
     {
-      "title": "Polscy medaliści bez premii. PKOl: nie stać nas na wypłatę. Neon Zondacrypto zdemontowany",
-      "summary": "Skoczkowie Kacper Tomasiak i Paweł Wąsek oraz panczenista Władimir Semirunnij, medaliści zimowych igrzysk w Mediolanie, wciąż nie dostali 950 tys. zł obiecanych przez sponsora PKOl — Zondacrypto. Termin płatności faktury minął 30 kwietnia, pieniądze nie wpłynęły. Rzeczniczka PKOl przyznała wprost: dziś nie stać nas na wypłatę. Wieczorem z siedziby komitetu zdemontowano neon tej firmy.",
-      "angle": "Sportowcy zdobyli medale dla kraju, a instytucja zarządzająca polskim olimpizmem przez dwa lata czerpała z logo firmy powiązanej z rosyjską przestępczością — i teraz tych samych sportowców zostawia bez obiecanych pieniędzy.",
-      "category": "inne",
-      "url": "https://www.bankier.pl/wiadomosc/Medalisci-zimowych-igrzysk-wciaz-bez-premii-PKOl-zdejmuje-neon-gieldy-Zondacrypto-9126400.html",
-      "source": "Bankier.pl"
+      "title": "Marszalek Czarzasty zaprasza na 'grudniowe swieta' - a sam zapalal swiece chanukowe w Sejmie",
+      "summary": "Zaproszenie marszalka Sejmu Wlodzimierza Czarzastego na coroczne spotkanie oplatowe nie zawieralo slow 'Boze Narodzenie' - pojawil sie termin 'grudniowe swieta'. Jednoczesnie Czarzasty publicznie uczestniczyl w zapaleniu swiec chanukowych w Sejmie. Politycy PiS zapowiedzieli wniosek o odwolanie marszalka, fala oburzenia w sieci.",
+      "angle": "Prywatnie na Chanuke tak, publicznie Boze Narodzenie juz nie - laickosc na pokaz, kiedy jest wygodna politycznie, to klasyczna hipokryzja godna odcinka.",
+      "category": "polityka",
+      "url": "https://wiadomosci.wp.pl/zamiast-bozego-narodzenia-grudniowe-swieta-w-sieci-fala-oburzenia-7360047755360736a",
+      "source": "Wirtualna Polska"
+    },
+    {
+      "title": "Rzad Tuska szuka planu B na weta Nawrockiego - przez TK, ktory sam nazywa nielegalnym",
+      "summary": "Wedlug Politico rzad Donalda Tuska przygotowuje plan obejscia kolejnych wet prezydenta przez skierowanie spraw do Trybunalu Konstytucyjnego. Problem: przez trzy lata rzad kwestonowal legalnosc obecnego skladu TK, nazywajac jego sedziow uzurpatorami. Minister sprawiedliwosci Zurek oficjalnie nazwal to 'planem B'.",
+      "angle": "Rzad, ktory przez 3 lata mowil, ze TK jest nielegalny, teraz chce go uzywac jako narzedzia do realizacji wlasnych reform - podrecznikowa hipokryzja na zadanie.",
+      "category": "polityka",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/rzad-tuska-szykuje-plan-b-chce-przeprowadzic-reformy-mimo-wet-prezydenta/",
+      "source": "Polsat News"
+    },
+    {
+      "title": "UOKiK stawia zarzuty Zabce i Dino: promocje to fikcja, ceny wyzsze niz bez rabatu",
+      "summary": "Urzad Ochrony Konkurencji i Konsumentow postawil zarzuty dwom najwiekszym sieciom sklepow spozywczych w Polsce. Zabka miala podawac jako cene referencyjna nie najnizsza cene z ostatnich 30 dni, lecz wyzsza - tak ze produkt 'przeceniony' kostowal tyle samo lub wiecej. Obu sieciom groza kary do 10% rocznego obrotu.",
+      "angle": "Sieci zyjace z haslem 'okazje dla kazdego' oskarzone o to, ze promocja istniala tylko w nazwie - zarabiamy na wrazeniu rabatu, nie na rzeczywistej znizce.",
+      "category": "korporacja",
+      "url": "https://www.rp.pl/konsumenci/art45632591-promocje-w-zabce-i-dino-pod-lupa-uokik-sieciom-groza-wysokie-kary",
+      "source": "Rzeczpospolita"
     }
   ]
 }
