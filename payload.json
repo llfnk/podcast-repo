@@ -1,29 +1,37 @@
 {
-  "date": "2026-05-01",
+  "date": "2026-12-18",
   "items": [
     {
-      "title": "TV Republika wzięła 37 mln od firmy z rosyjskim śladem. Sakiewicz: ceny były konkurencyjne",
-      "summary": "Instytut Monitorowania Mediów ujawnił, że TV Republika odebrała blisko 37 mln zł — 70 proc. całego budżetu reklamowego Zondacrypto — za prawie 6000 spotów emitowanych przez dwa lata. Firma jest powiązana z rosyjską mafią i objęta śledztwem ws. oszustwa wobec 30 tys. klientów. Tomasz Sakiewicz twierdzi, że dane są zawyżone siedmiokrotnie, a ceny na jego antenie były po prostu bardziej konkurencyjne. Kaczyński ogłosił, że PiS nie ma nic wspólnego z tą firmą — choć przez dwa lata to Republika reklamowała ją swoim widzom.",
-      "angle": "Stacja budująca markę na walce z rosyjskim wpływem przez dwa lata zarabiała grube miliony na reklamach podmiotu uznanego za powiązany z rosyjską przestępczością zorganizowaną — i tłumaczy się stawkami cenowymi.",
-      "category": "media",
-      "url": "https://www.rp.pl/media/art44230831-tv-republika-zarobila-miliony-na-reklamach-zondacrypto-sakiewicz-zaprzecza",
-      "source": "Rzeczpospolita"
-    },
-    {
-      "title": "Nawrocki w 9 miesięcy zawetował więcej ustaw niż Duda przez 10 lat prezydentury",
-      "summary": "Karol Nawrocki zawetował już ponad 30 ustaw od inauguracji w sierpniu 2025 r. Andrzej Duda przez całe dwie kadencje zdążył zawetować 19 ustaw, Komorowski przez 5 lat — 11. Minister Żurek alarmuje: w zaledwie 4 miesiące Nawrocki zawetował tyle co Lech Kaczyński przez całą kadencję i jeśli utrzyma tempo, do wiosny 2027 pobije łączny dorobek wszystkich poprzedników razem wziętych.",
-      "angle": "Prezydent bije historyczne rekordy blokady legislacyjnej — tyle że każde weto to konkretna ustawa, która nie wchodzi w życie, a wyborcy rzadko słyszą co dokładnie zablokował i dlaczego.",
+      "title": "Wiceminister zdrowia z dyplomem Collegium Humanum dostała od resortu 36 tys. zł na drugie MBA",
+      "summary": "Zero.pl ujawnił, że Ministerstwo Zdrowia sfinansowało Katarzynie Kęckiej studia MBA na Uczelni Łazarskiego za 36,2 tys. zł, choć miała już MBA z Collegium Humanum. Resort i ówczesny dyrektor generalny przerzucają się odpowiedzialnością za to, kto złożył wniosek. Kęcka przestała pełnić funkcję 18 grudnia.",
+      "angle": "Rząd rozlicza Collegium Humanum, a własna wiceminister kolekcjonuje dyplomy na koszt podatnika — i dopiero wpadka w mediach kończy karierę.",
       "category": "polityka",
-      "url": "https://konkret24.tvn24.pl/polityka/karol-nawrocki-zawetowal-rekordowa-liczbe-ustaw-policzylismy-st8881758",
-      "source": "TVN24 Konkret24"
+      "url": "https://www.wprost.pl/kraj/12535408/katarzyna-kecka-i-studia-mba-z-budzetu-resortu-dyplom-z-collegium-humanum-w-tle.html",
+      "source": "Wprost"
     },
     {
-      "title": "Polscy medaliści bez premii. PKOl: nie stać nas na wypłatę. Neon Zondacrypto zdemontowany",
-      "summary": "Skoczkowie Kacper Tomasiak i Paweł Wąsek oraz panczenista Władimir Semirunnij, medaliści zimowych igrzysk w Mediolanie, wciąż nie dostali 950 tys. zł obiecanych przez sponsora PKOl — Zondacrypto. Termin płatności faktury minął 30 kwietnia, pieniądze nie wpłynęły. Rzeczniczka PKOl przyznała wprost: dziś nie stać nas na wypłatę. Wieczorem z siedziby komitetu zdemontowano neon tej firmy.",
-      "angle": "Sportowcy zdobyli medale dla kraju, a instytucja zarządzająca polskim olimpizmem przez dwa lata czerpała z logo firmy powiązanej z rosyjską przestępczością — i teraz tych samych sportowców zostawia bez obiecanych pieniędzy.",
-      "category": "inne",
-      "url": "https://www.bankier.pl/wiadomosc/Medalisci-zimowych-igrzysk-wciaz-bez-premii-PKOl-zdejmuje-neon-gieldy-Zondacrypto-9126400.html",
-      "source": "Bankier.pl"
+      "title": "Urząd wojewódzki 788 dni nie wysłał jednego wezwania. Sąd: stwarza pozory prowadzenia postępowania",
+      "summary": "WSA we Wrocławiu uznał, że urząd wojewódzki przez 788 dni nie wezwał do uzupełnienia dokumentów, a wezwanie wysłał dopiero po skardze do sądu. Według NIK koszty przewlekłości w kontrolowanym okresie przekroczyły 12 mln zł, podczas gdy 15 pozostałych urzędów wojewódzkich wydało łącznie ok. 80 tys. zł. Wyrok jest nieprawomocny.",
+      "angle": "Urzędnicy w pocie czoła pozorują pracę, a rachunek za pozory płaci podatnik — 12 mln zł za niewysłanie pisma.",
+      "category": "urzędy",
+      "url": "https://24wroclaw.pl/artykul/urzednicy-pozoruja-n1891979",
+      "source": "24wroclaw.pl"
+    },
+    {
+      "title": "Cukiernia zdjęła świąteczną dekorację po ostrzeżeniu o karze — miasto samo wcześniej do dekorowania zachęcało",
+      "summary": "W Stalowej Woli właściciele cukierni Jugo zdemontowali bożonarodzeniową dekorację po wiadomości z urzędu miasta, który zagroził karą finansową. Miasto wcześniej publicznie zachęcało do świątecznego ozdabiania przestrzeni.",
+      "angle": "Najpierw apel o magię świąt, potem urzędnicza groźba kary — klasyczne „zasady są, ale nikt nie wie jakie”.",
+      "category": "urzędy",
+      "url": "https://www.se.pl/rzeszow/chcieli-podarowac-mieszkancom-odrobine-swiatecznej-magii-urzednicy-zagrozili-im-kara-aa-5c5y-o44r-C1zL.html",
+      "source": "Super Express"
+    },
+    {
+      "title": "Onet: ułaskawienia za wpłaty na fundację pierwszej damy? Kancelaria Prezydenta mówi o kłamstwach i operacji",
+      "summary": "Onet opisał rzekomy mechanizm załatwiania ułaskawień powiązany z fundacją Marty Nawrockiej i aferą Zondacrypto. Kancelaria Prezydenta stanowczo zaprzecza, a Siemoniak odpowiada, że ABW przekaże jej informacje o czynnościach dotyczących bezpieczeństwa prezydenta. Posłowie KO żądają księgi wejść i wyjść do Pałacu — sprawa jest na etapie oskarżeń i zaprzeczeń, nie ustaleń.",
+      "angle": "Wojna na komunikaty: każda ze stron ma „dowody”, a słuchacz ma zdecydować, komu bardziej się nie chce wierzyć.",
+      "category": "polityka",
+      "url": "https://wiadomosci.wp.pl/afera-wokol-rzekomych-ulaskawien-abw-odpowiada-kancelarii-prezydenta-7362765075462368a",
+      "source": "WP"
     }
   ]
 }
